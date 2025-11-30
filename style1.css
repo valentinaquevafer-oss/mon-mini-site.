@@ -1,0 +1,127 @@
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    line-height: 1.5;
+    background-color: #000000; /* fond noir */
+    color: #ffffff; /* texte blanc */
+}
+
+/* Titres */
+h1, h2 {
+    text-align: center;
+    color: #ffffff;
+}
+
+/* Sections avec image à gauche et texte à droite */
+.section {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px; /* espace entre l'image et le texte */
+    margin-bottom: 30px;
+}
+
+.section img {
+    width: 200px;
+    height: auto;
+    flex-shrink: 0; /* empêche l'image de rétrécir */
+    border: 2px solid #ffffff; /* contour blanc */
+}
+
+.section-text {
+    flex: 1; /* texte prend le reste de l'espace */
+}
+
+/* Vidéos YouTube centrées */
+iframe {
+    display: block;
+    margin: 20px auto;
+    border: 2px solid #ffffff;
+}
+
+/* Adaptation pour petits écrans */
+@media (max-width: 600px) {
+    .section {
+        flex-direction: column; /* texte sous l'image sur mobile */
+        align-items: center;
+    }
+}
+
+/* Paragraphe coloré */
+#parableu { color: blue; }
+#paravert { color: green; }
+
+/* Encadré */
+#paraencadre {
+    border-width: 2px;
+    border-style: groove;
+    border-color: firebrick;
+    padding: 5px;
+}
+
+/* Liste */
+li { color: whitesmoke; }
+
+/* Tableau */
+#tab {
+    border: 2px solid blue;
+    border-collapse: collapse;
+    margin: auto;
+    font-family: cursive;
+    font-size: medium;
+    color: greenyellow;
+}
+
+/* Menu de navigation */
+#nav {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+}
+#nav li {
+    float: left;
+    width: 150px;
+    border: 1px solid #600;
+    margin-right: 1px;
+    color: #fff;
+    background: #c00;
+}
+#nav li a {
+    display: block;
+    background: #c00;
+    color: #fff;
+    font: 1em "Trebuchet MS", Arial, sans-serif;
+    line-height: 1em;
+    padding: 4px 0;
+    text-align: center;
+    text-decoration: none;
+}
+#nav li a:hover, #nav li a:focus, #nav li a:active {
+    background: #900;
+    text-decoration: underline;
+}
+
+/* Footer */
+footer {
+    display: flex;
+    justify-content: center;
+    padding: 5px;
+    background-color: #222;
+    color: #fff;
+}
+
+/* Header avec image */
+header.page-header {
+    background: no-repeat left/cover url(https://guadeloupe-numerique.fr/sites/default/files/styles/project__1200x900_/public/ingenieure-feminin.jpg?itok=xSJ_LwpD);
+    display: flex;
+    height: 120px;
+    align-items: center;
+    color: #fff;
+    text-shadow: #000 0 0 0.2em;
+}
+
+header.page-header > h1 {
+    font: bold calc(1em + 2 * (100vw - 120px) / 100) 'Dancing Script', cursive, fantasy;
+    margin: 2%;
+}
